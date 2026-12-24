@@ -1,0 +1,28 @@
+.page__content {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.chronology__image {
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+.chronology__title {
+  font-family: "Montserrat", sans-serif;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.chronology__list {
+  font-family: "Oswald", sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  padding-left: 30px;
+}
+.chronology__item {
+  margin-left: 5px;
+  margin-bottom: 12px;
+}
+.chronology__date {
+  color: brown;
+}

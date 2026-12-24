@@ -1,0 +1,93 @@
+@font-face {
+  font-family: 'Oswald';
+  src: url('../font/Oswald-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../font/Montserrat-VariableFont_wght.ttf') format('truetype');
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.page {
+  width: 100%;
+  margin: 0 auto;
+  font-family: 'Raleway', sans-serif;
+  background-color: #f9f4f5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+li,
+blockquote {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+/* Шапка и навигация */
+.header {
+  background-color: brown;
+  margin: 20px;
+  padding: 20px 0;
+  border: 2px solid black;
+  border-radius: 20px;
+  position: sticky;
+  top: 20px;
+  z-index: 50;
+}
+
+.nav__list {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  gap: 40px;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+}
+
+.nav__item {
+  display: flex;
+  align-items: center;
+}
+
+.nav__link,
+.btn {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  transition: opacity 0.2s;
+}
+
+.nav__link:hover,
+.btn:hover {
+  opacity: 0.8;
+}
+
+.nav__link--active,
+.btn--active {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}

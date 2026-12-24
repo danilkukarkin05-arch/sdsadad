@@ -1,0 +1,36 @@
+.page__content {
+  padding: 20px 40px;
+}
+
+.ship__title {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.ship__image {
+  width: 400px;
+  border-radius: 16px;
+}
+
+.ship__tagline {
+  font-size: 24px;
+  margin-bottom: 10px;
+  margin-top: 30px;
+}
+
+.ship__subtitle {
+  font-size: 32px;
+  margin-bottom: 10px;
+  margin-top: 30px;
+}
+
+.ship__list {
+  font-family: 'Oswald', sans-serif;
+  list-style-position: inside;
+}
+
+.ship__item {
+  font-size: 18px;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}

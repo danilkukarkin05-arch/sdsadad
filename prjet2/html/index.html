@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пират</title>
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com/" crossorigin />
+    <link href="https://googleapis.com/" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/zaiavka.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <nav class="nav header__nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a
+              href="index.html"
+              class="nav__link nav__link--active btn btn--active"
+              >Главная</a
+            >
+          </li>
+          <li class="nav__item">
+            <a href="blackpearl.html" class="nav__link btn">О корабле</a>
+          </li>
+          <li class="nav__item">
+            <a href="adventures.html" class="nav__link btn"
+              >Приключения Джека</a
+            >
+          </li>
+          <li class="nav__item">
+            <a href="films.html" class="nav__link btn">Фильмы</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="content page__content">
+      <section class="hero">
+        <h1 class="hero__title">Привет, Я Капитан Джек Воробей!</h1>
+        <img
+          class="hero__image"
+          src="../images/djekk.jpg"
+          alt="Капитан Джек Воробей"
+        />
+        <h3 class="hero__tagline">Смекаешь?</h3>
+
+        <h2 class="hero__subtitle">
+          Главный герой серии фильмов «Пираты Карибского моря»
+        </h2>
+        <ul class="hero__list">
+          <li class="hero__item">
+            <strong class="hero__label">Характер:</strong> эксцентричный и
+            хитрый пират, для которого свобода важнее богатства и власти.
+          </li>
+          <li class="hero__item">
+            <strong class="hero__label">Образ:</strong> дреды, подведённые
+            глаза, пиратская шляпа, особая походка, любовь к рому и фирменное
+            «Смекаешь?».
+          </li>
+          <li class="hero__item">
+            <strong class="hero__label">Главные мотивы:</strong> возвращение и
+            сохранение своего корабля — «Чёрной жемчужины» — и постоянные
+            приключения между флотом, пиратами и мистикой.
+          </li>
+        </ul>
+      </section>
+      <button
+        class="call-button page__call-button"
+        onclick="alert('+79090613775')"
+      >
+        Позвонить
+      </button>
+    </main>
+    <footer class="footer page__footer"></footer>
+    <!-- Переключатель открытия/закрытия модального окна -->
+    <input class="modal-toggle" type="checkbox" id="crewModalToggle" />
+
+    <!-- Всплывающее уведомление после отправки -->
+    <div class="toast page__toast" id="crewSuccess">
+      <span class="toast__text"
+        >Заявка принята! Капитан рассмотрит её за бутылкой рома.</span
+      >
+      <a class="toast__close" href="#" aria-label="Закрыть">×</a>
+    </div>
+
+    <!-- Кнопка справа снизу -->
+    <label class="crew-button page__crew-button" for="crewModalToggle">
+      Заявка в команду
+    </label>
+
+    <!-- Модальное окно с формой -->
+    <div class="modal page__modal">
+      <label class="modal__overlay" for="crewModalToggle"></label>
+      <div class="modal__window">
+        <label class="modal__close" for="crewModalToggle" aria-label="Закрыть"
+          >×</label
+        >
+        <h2 class="modal__title">Заявка в команду «Чёрной жемчужины»</h2>
+
+        <form class="crew-form" action="#crewSuccess">
+          <div class="crew-form__group">
+            <label class="crew-form__label" for="crewFio">ФИО</label>
+            <input
+              class="crew-form__input"
+              type="text"
+              id="crewFio"
+              name="fio"
+              placeholder="Джек Воробей"
+              required
+            />
+          </div>
+
+          <div class="crew-form__group">
+            <label class="crew-form__label" for="crewBirth"
+              >Дата рождения</label
+            >
+            <input
+              class="crew-form__input"
+              type="date"
+              id="crewBirth"
+              name="birth"
+              required
+            />
+          </div>
+
+          <div class="crew-form__group">
+            <label class="crew-form__label" for="crewNickname">Кликуха</label>
+            <input
+              class="crew-form__input"
+              type="text"
+              id="crewNickname"
+              name="nickname"
+              placeholder="Например: Одноглазый Билл"
+              required
+            />
+          </div>
+
+          <div class="crew-form__group">
+            <label class="crew-form__label" for="crewEducation"
+              >Образование</label
+            >
+            <input
+              class="crew-form__input"
+              type="text"
+              id="crewEducation"
+              name="education"
+              placeholder="Морская академия / Самоучка"
+              required
+            />
+          </div>
+
+          <div class="crew-form__group">
+            <label class="crew-form__label" for="crewExperience"
+              >Опыт в море (лет)</label
+            >
+            <input
+              class="crew-form__input"
+              type="number"
+              id="crewExperience"
+              name="experience"
+              min="0"
+              max="60"
+              placeholder="Например: 5"
+              required
+            />
+          </div>
+
+          <div class="crew-form__group">
+            <label class="crew-form__label" for="crewRum"
+              >Уровень любви к рому (от 1 до 10)</label
+            >
+            <input
+              class="crew-form__range"
+              type="range"
+              id="crewRum"
+              name="rumLevel"
+              min="1"
+              max="10"
+              value="8"
+            />
+          </div>
+
+          <div class="crew-form__group">
+            <span class="crew-form__label">Как с вами связаться</span>
+
+            <div class="crew-form__radio-group">
+              <input
+                class="crew-form__radio-input"
+                type="radio"
+                name="contactType"
+                id="contactPhone"
+                checked
+              />
+              <label class="crew-form__radio-label" for="contactPhone"
+                >Телефон</label
+              >
+
+              <input
+                class="crew-form__radio-input"
+                type="radio"
+                name="contactType"
+                id="contactEmail"
+              />
+              <label class="crew-form__radio-label" for="contactEmail"
+                >Почта</label
+              >
+            </div>
+
+            <input
+              class="crew-form__input crew-form__input--phone"
+              type="tel"
+              name="phone"
+              placeholder="+7 (999) 000-00-00"
+            />
+            <input
+              class="crew-form__input crew-form__input--email"
+              type="email"
+              name="email"
+              placeholder="pirate@blackpearl.sea"
+            />
+          </div>
+
+          <div class="crew-form__group crew-form__group--checkbox">
+            <input
+              class="crew-form__checkbox"
+              type="checkbox"
+              id="crewCode"
+              name="pirateCode"
+              required
+            />
+            <label class="crew-form__checkbox-label" for="crewCode">
+              Клянусь соблюдать Пиратский кодекс
+            </label>
+          </div>
+
+          <input class="crew-form__submit" type="submit" value="Отправить" />
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
